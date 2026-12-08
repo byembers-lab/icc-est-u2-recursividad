@@ -3,6 +3,7 @@ public class App {
         //runEjemplo();
         //runEjemplo2();
         runEjemplo3();
+        System.out.println("Prueba JDK LInux");
     }
 
     /**
